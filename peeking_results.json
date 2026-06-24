@@ -1,0 +1,7 @@
+{
+  "n_looks": 20,
+  "n_simulations": 2000,
+  "naive_fpr": 0.259,
+  "fixed_horizon_fpr": 0.0505,
+  "alpha": 0.05
+}
